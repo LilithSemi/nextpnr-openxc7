@@ -38,6 +38,7 @@ set(TEST_SOURCES
     tests/hold_fix_test.cc
     tests/json_frontend_test.cc
     tests/pack_test.cc
+    tests/placer1_test.cc
     tests/part_resources_test.cc
     tests/pip_delay_test.cc
     tests/predict_delay_test.cc
